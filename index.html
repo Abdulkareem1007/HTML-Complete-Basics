@@ -1,0 +1,5250 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Learning HTML.</title>
+
+    <!--Base element-->
+    <!-- <base target="_blank"> link open in same tab. -->
+    <!-- <base target="_self"> same page. -->
+    <!-- <base target="_parent"> used in iframe open the link on parent frame.. -->
+    <base target="_top" />
+    <!-- it breaks out of frames or iframes and loads the link in the entire current window/tab — not a new one.-->
+  </head>
+  <body>
+    <div id="global-attributes">
+      <h1>Global Attributes</h1>
+      <p>These attributes are common to almost all HTML elements.</p>
+
+      <table border="1">
+        <tr>
+          <th>Attribute</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>id</td>
+          <td>Unique identifier for the element</td>
+        </tr>
+        <tr>
+          <td>class</td>
+          <td>CSS class(es) for styling</td>
+        </tr>
+        <tr>
+          <td>style</td>
+          <td>Inline CSS</td>
+        </tr>
+        <tr>
+          <td>title</td>
+          <td>Tooltip text on hover</td>
+        </tr>
+        <tr>
+          <td>lang</td>
+          <td>Language of content</td>
+        </tr>
+        <tr>
+          <td>dir</td>
+          <td>Text direction (`ltr` or `rtl`)</td>
+        </tr>
+        <tr>
+          <td>hidden</td>
+          <td>Hides the element from view</td>
+        </tr>
+        <tr>
+          <td>tabindex</td>
+          <td>Specifies tab order</td>
+        </tr>
+        <tr>
+          <td>accesskey</td>
+          <td>Keyboard shortcut</td>
+        </tr>
+        <tr>
+          <td>draggable</td>
+          <td>Whether the element can be dragged</td>
+        </tr>
+        <tr>
+          <td>contenteditable</td>
+          <td>Whether the content is editable</td>
+        </tr>
+        <tr>
+          <td>data-*</td>
+          <td>Custom data attributes for JavaScript</td>
+        </tr>
+      </table>
+    </div>
+
+    <div id="aria-attributes">
+      <h1>ARIA Attributes</h1>
+      <p>
+        These attributes enhance accessibility and can be applied to most
+        semantic HTML elements when needed.
+      </p>
+
+      <table border="1">
+        <tr>
+          <th>Attribute</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>role</td>
+          <td>
+            Defines the semantic role of an element (e.g.,
+            <code>navigation</code>, <code>complementary</code>,
+            <code>main</code>)
+          </td>
+        </tr>
+        <tr>
+          <td>aria-label</td>
+          <td>
+            Defines a string label for the element (used by screen readers)
+          </td>
+        </tr>
+        <tr>
+          <td>aria-labelledby</td>
+          <td>References an element ID that labels this element</td>
+        </tr>
+        <tr>
+          <td>aria-describedby</td>
+          <td>References an element ID that describes this element</td>
+        </tr>
+        <tr>
+          <td>aria-hidden</td>
+          <td>
+            Hides the element from assistive technologies when set to
+            <code>true</code>
+          </td>
+        </tr>
+        <tr>
+          <td>aria-live</td>
+          <td>
+            Specifies that updates to the region should be announced by screen
+            readers
+          </td>
+        </tr>
+        <tr>
+          <td>aria-current</td>
+          <td>
+            Indicates the current item within a set (like a nav menu or stepper)
+          </td>
+        </tr>
+        <tr>
+          <td>aria-expanded</td>
+          <td>Indicates whether the element is expanded or collapsed</td>
+        </tr>
+        <tr>
+          <td>aria-pressed</td>
+          <td>Indicates the pressed state of toggle buttons</td>
+        </tr>
+        <tr>
+          <td>aria-disabled</td>
+          <td>
+            Marks the element as disabled (similar to <code>disabled</code>)
+          </td>
+        </tr>
+        <tr>
+          <td>aria-checked</td>
+          <td>
+            Used on checkboxes and radio buttons to define their checked state
+          </td>
+        </tr>
+        <tr>
+          <td>aria-selected</td>
+          <td>Defines the selected state (e.g., in tabs or options)</td>
+        </tr>
+      </table>
+    </div>
+
+    <h1>Head element.</h1>
+    <p>
+      It is the root element for all the Html element inside the html document.
+    </p>
+    <h2>Attributes:-</h2>
+    <p>
+      <em> <b>lang:-</b></em> use to specify the language of the content in Html
+      document.
+    </p>
+    <p>
+      <em> <b>dir:-</b> </em>used to specify the direction of the (rtl)
+      right-to-left or (ltr) left-to-right.
+    </p>
+
+    <div>
+      <h1>Title element.</h1>
+      <p>It is use to give title to the webpage.</p>
+      <p>It appears on the browser tab.</p>
+      <p>It use as bookmarkname when we bookmark any website.</p>
+      <p>It include relevent keywords used for SEO.</p>
+      <h2>Attributes:-</h2>
+      <p>not need.</p>
+    </div>
+
+    <div>
+      <h1>Base element.</h1>
+      <p>It provide base element to all the links in the html document.</p>
+      <p>
+        It also provide a default target tot all the hyperlink and forms(example
+        to open in new tab etc.)
+      </p>
+      <p>only one base url is allowed per html document.</p>
+      <h2>Attributes:-</h2>
+      <p>
+        <em><b>href:-</b></em> set the base URL to all the relative urls
+        like(images, css, js, anchor links etc.)
+      </p>
+      <p>
+        <em><b>target:-</b></em> Sets the default target for all links and forms
+        (_self, _blank, _parent, _top, or a frame name)
+      </p>
+      <p>
+        example--<a href="https://www.google.com"
+          >Google will open in new tab(_blank)</a
+        >
+      </p>
+      <p>
+        example--<a href="https://www.facebook.com"
+          >Facebook will open in same tab.(_self)</a
+        >
+      </p>
+      <p>
+        example--<a href="https://www.instagram.com"
+          >Instagram works only in iframe,it will open the link on parent frame.
+          other wise (_self)</a
+        >
+      </p>
+      <p>
+        example--<a href="https://www.linkedin.com"
+          >Linkedin will breaks out of frames or iframes and loads the link in
+          the entire current window/tab — not a new one.(_top)</a
+        >
+      </p>
+    </div>
+
+    <div>
+      <h1>Link element</h1>
+      <p>
+        It is used of link exteral resource to html document commonly css file.
+      </p>
+      <h2>Attributes:-</h2>
+      <p>
+        <em><b> rel:-(required)</b></em> Specifies relationship between current
+        document and the linked resource(it is required)
+      </p>
+      <p>
+        <em><b> href:-(required)</b></em> Specifies the URL for the resource.
+      </p>
+      <p>
+        <em><b> type:-</b></em> Specify MIME(multipurpose Internet Mail
+        extention.) of the resource (like for css:-(text/css),html
+        file(text/htm),js(text/javascript) or application/javascript) etc.
+      </p>
+      <p>
+        <em><b> media:-</b></em> specifies the media type or query for which
+        (screen,print,max-with:"px") the resource is design for.
+      </p>
+      <p>
+        <em><b> as: </b></em>specifies type of content being linked to, wne
+        using (rel="preload" or rel="prefetch")
+      </p>
+      <p>
+        <em><b> crossorigin:-</b></em> it specifies whether to send the
+        CORS(cross origin request) credentials. values:(anonymous or
+        use-credentials)
+      </p>
+      <p>
+        <em><b> hreflang:-</b></em> it specifies language of linked resource.
+      </p>
+      <p>
+        <em><b> sizes:-</b></em> it is use with rel="icon" to specify the size
+        of the icons.
+      </p>
+      <p>
+        <em><b> title:-</b></em> it specifies title of the linked resource
+      </p>
+      <p>
+        <em><b> integrity:-</b></em> provide the subresource integrity(SRI) hash
+        to verify the file hasn't been tampered with.
+      </p>
+      <p>
+        <em><b> disabled:-</b></em> to disabled alternate stylesheet.
+      </p>
+
+      <h3>values of rel attribute</h3>
+
+      <table border="1">
+        <thead>
+          <tr>
+            <th>rel Value</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>stylesheet</code></td>
+            <td>Links an external CSS file to style the page.</td>
+          </tr>
+          <tr>
+            <td><code>icon</code></td>
+            <td>Links the site’s favicon (browser tab icon).</td>
+          </tr>
+          <tr>
+            <td><code>preload</code></td>
+            <td>
+              Tells the browser to load a resource early (e.g. fonts, images) to
+              improve performance.
+            </td>
+          </tr>
+          <tr>
+            <td><code>prefetch</code></td>
+            <td>
+              Tells the browser to fetch a resource in advance for future
+              navigation.
+            </td>
+          </tr>
+          <tr>
+            <td><code>alternate</code></td>
+            <td>
+              Links to an alternate version of the page (e.g. another language
+              or RSS feed).
+            </td>
+          </tr>
+          <tr>
+            <td><code>manifest</code></td>
+            <td>Links to a web app manifest (for Progressive Web Apps).</td>
+          </tr>
+          <tr>
+            <td><code>canonical</code></td>
+            <td>
+              Tells search engines the preferred URL of a page (for SEO, to
+              avoid duplicate content).
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>meta element</h1>
+      <p>
+        meta element is use to provide metadata(data about the data) about the
+        Html document. Information like character enconing, page description,
+        keywords, author, viewpoint, etc.
+      </p>
+      <code>
+        syntex:- '<'meta name="description" content="Html Tutorials."'>'</code
+      >
+
+      <p>Example1: character encoding.</p>
+      <code>'<'meta charset="UTF-8"''>'' </code>
+
+      <p>Example2: SEO Description.</p>
+      <code
+        ><'meta name="description" content="Learn HTML, CSS, and JavaScript with
+        free tutorials.">
+      </code>
+
+      <p>Example3: Author Info.</p>
+      <code><'meta name="author" content="John Doe"> </code>
+
+      <p>Example4: Keywords (Not important for modern SEO)</p>
+      <code
+        ><'meta name="keywords" content="HTML, CSS, JavaScript, Tutorials">
+      </code>
+
+      <p>Example5: viewpoint(for responsive design.)</p>
+      <code
+        ><'meta name="viewport" content="width=device-width,
+        initial-scale=1.0"></code
+      >
+
+      <p>Example6: Refresh the Page After 5 Seconds</p>
+      <code><'meta http-equiv="refresh" content="5"></code>
+
+      <p>Example7: character encoding.</p>
+      <code
+        ><'meta property="og:title" content="My Page Title"> <'meta
+        property="og:image" content="image.jpg"> <'meta
+        property="og:description" content="Short description for social
+        sharing."></code
+      >
+
+      <h2>Attributes</h2>
+
+      <p>
+        <em><b> name:-</b></em> define the name of metadata. (e.g.,
+        description,keyword,author).
+      </p>
+      <p>
+        <em><b> charset:-</b></em> To set the character encoding (e.g:-UTF-8).
+      </p>
+
+      <p>
+        <em><b> content:-</b></em> to write the value associated with name or
+        http-equiv.
+      </p>
+
+      <p>
+        <em><b> http-equiv:-</b></em> to simulate HTTP headers(e.g
+        refresh,content-type,cache-control).
+      </p>
+    </div>
+
+    <div>
+      <h1>style element</h1>
+      <p>
+        it is use to embed the CSS directly inside an HTML document. it is used
+        inside head element.
+      </p>
+      <code>
+        syntex:- <'style> body{ background-color: aqua; h1{ color:
+        blueviolet;}}<'/style></code
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        <em><b>media:-</b></em> Applies style to specific devices/media
+      </p>
+      <p>
+        <em><b>title:-</b></em> Used to name the style blocks.
+      </p>
+      <p>
+        <em><b>blocking</b></em> Blocks render until styles are applyed.
+      </p>
+
+      <h2>Examples:</h2>
+      Applies the CSS rules only if the media condition is true (e.g., screen
+      size or device type)
+      <pre>
+            <'style media="print">
+              body {
+                    background-color: white;
+                     color: black;
+                    }
+            <'/style>
+        </pre
+      >
+      Allows grouping stylesheets into named sets. Mainly used with <'link> +
+      <'style'> for alternate styles (like themes).
+
+      <pre>
+            <'style title="dark-theme">
+                body {
+                     background-color: black;
+                     color: white;
+                    }
+            <'/style>
+        </pre
+      >
+
+      Tells the browser to block rendering until the styles are processed. Only
+      used for critical styles in Chromium browsers (like Chrome).
+
+      <pre>
+            <'style blocking>
+              body {
+                 visibility: hidden;
+                }
+            <'/style>
+        </pre
+      >
+    </div>
+
+    <div>
+      <h1>body element.</h1>
+      <p>
+        The <'body> element contains all the visible content of an HTML document
+        — text, images, videos, links, buttons, etc.
+      </p>
+      <h2>Attributes.</h2>
+      <table border="1">
+        <tr>
+          <th>Attribute</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>id</td>
+          <td>Unique identifier for the body element</td>
+        </tr>
+        <tr>
+          <td>class</td>
+          <td>CSS class(es) for styling</td>
+        </tr>
+        <tr>
+          <td>style</td>
+          <td>Inline CSS styles</td>
+        </tr>
+        <tr>
+          <td>title</td>
+          <td>Tooltip text on hover</td>
+        </tr>
+        <tr>
+          <td>lang</td>
+          <td>Language of the content</td>
+        </tr>
+        <tr>
+          <td>dir</td>
+          <td>Text direction (`ltr` or `rtl`)</td>
+        </tr>
+        <tr>
+          <td>hidden</td>
+          <td>Hides the element from view</td>
+        </tr>
+        <tr>
+          <td>tabindex</td>
+          <td>Specifies tab order</td>
+        </tr>
+        <tr>
+          <td>accesskey</td>
+          <td>Shortcut key to focus the element</td>
+        </tr>
+        <tr>
+          <td>data-*</td>
+          <td>Custom data attributes for JavaScript</td>
+        </tr>
+      </table>
+    </div>
+
+    <div>
+      <h1>article element</h1>
+      <p>
+        It represents a self-contained, independent piece of content that can be
+        distributed or reused on its own.
+      </p>
+      <h3>use case.</h3>
+      <ul>
+        <li>Bog Post.</li>
+        <li>News Articles.</li>
+        <li>Forum post.</li>
+        <li>User comments</li>
+        <li>Product card.</li>
+      </ul>
+
+      <h3>1. Global Attributes</h3>
+      <table border="1">
+        <tr>
+          <th>Attribute</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>id</td>
+          <td>Unique identifier for the article element</td>
+        </tr>
+        <tr>
+          <td>class</td>
+          <td>Assigns CSS class(es) to the article</td>
+        </tr>
+        <tr>
+          <td>style</td>
+          <td>Inline CSS styles</td>
+        </tr>
+        <tr>
+          <td>title</td>
+          <td>Tooltip text shown on hover</td>
+        </tr>
+        <tr>
+          <td>lang</td>
+          <td>Specifies the language of the content</td>
+        </tr>
+        <tr>
+          <td>dir</td>
+          <td>Text direction (`ltr` or `rtl`)</td>
+        </tr>
+        <tr>
+          <td>hidden</td>
+          <td>Hides the element from view</td>
+        </tr>
+        <tr>
+          <td>tabindex</td>
+          <td>Sets tab order for keyboard navigation</td>
+        </tr>
+        <tr>
+          <td>accesskey</td>
+          <td>Specifies a keyboard shortcut to access the article</td>
+        </tr>
+        <tr>
+          <td>data-*</td>
+          <td>Custom data attributes for JavaScript</td>
+        </tr>
+      </table>
+
+      <h3>2. ARIA (Accessibility) Attributes</h3>
+      <table border="1">
+        <tr>
+          <th>Attribute</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>role</td>
+          <td>Defines the role of the element (e.g., `article`, `document`)</td>
+        </tr>
+        <tr>
+          <td>aria-labelledby</td>
+          <td>Points to an element that labels the article</td>
+        </tr>
+        <tr>
+          <td>aria-describedby</td>
+          <td>Points to an element that describes the article</td>
+        </tr>
+      </table>
+    </div>
+
+    <h1>section element</h1>
+    <p>it is use to thematic grouping of releted content with in a document.</p>
+    <h2>Example</h2>
+
+    <pre>
+        <'section>
+          <'h2>About Us<'/h2>
+          <'p>We provide web development services worldwide.<'/p>
+        <'/section>
+    </pre>
+
+    <h3>1. Global Attributes</h3>
+    <table border="1">
+      <tr>
+        <th>Attribute</th>
+        <th>Description</th>
+      </tr>
+      <tr>
+        <td>id</td>
+        <td>Unique identifier</td>
+      </tr>
+      <tr>
+        <td>class</td>
+        <td>CSS class for styling</td>
+      </tr>
+      <tr>
+        <td>style</td>
+        <td>Inline CSS styling</td>
+      </tr>
+      <tr>
+        <td>title</td>
+        <td>Tooltip shown on hover</td>
+      </tr>
+      <tr>
+        <td>lang</td>
+        <td>Language of the content</td>
+      </tr>
+      <tr>
+        <td>dir</td>
+        <td>Text direction (`ltr` or `rtl`)</td>
+      </tr>
+      <tr>
+        <td>hidden</td>
+        <td>Hides the element</td>
+      </tr>
+      <tr>
+        <td>tabindex</td>
+        <td>Tab key navigation order</td>
+      </tr>
+      <tr>
+        <td>accesskey</td>
+        <td>Keyboard shortcut key</td>
+      </tr>
+      <tr>
+        <td>draggable</td>
+        <td>Defines if the section is draggable</td>
+      </tr>
+      <tr>
+        <td>contenteditable</td>
+        <td>Makes the section content editable</td>
+      </tr>
+      <tr>
+        <td>data-*</td>
+        <td>Custom attributes for JavaScript</td>
+      </tr>
+    </table>
+
+    <h3>2. ARIA (Accessibility) Attributes</h3>
+    <table border="1">
+      <tr>
+        <th>Attribute</th>
+        <th>Description</th>
+      </tr>
+      <tr>
+        <td>role</td>
+        <td>Defines the semantic role (e.g., `region`)</td>
+      </tr>
+      <tr>
+        <td>aria-labelledby</td>
+        <td>Points to an element labeling the section</td>
+      </tr>
+      <tr>
+        <td>aria-describedby</td>
+        <td>Points to an element describing the section</td>
+      </tr>
+    </table>
+
+    <div>
+      <h1>nav element</h1>
+      <p>
+        it use to represents a section of navigation links. use to group the
+        major navigation blocks like. Menus, table of content, pagination links.
+      </p>
+      <h2>Example</h2>
+      <pre>
+        <'nav>
+          <'ul>
+            <'li><'a href="/">Home<'/a><'/li>
+            <'li><'a href="/about">About<'/a><'/li>
+            <'li><'a href="/services">Services<'/a><'/li>
+            <'li><'a href="/contact">Contact<'/a><'/li>
+           <'/ul>
+        <'/nav>
+    </pre
+      >
+      <h2>1. Global Attributes</h2>
+      <table border="1">
+        <tr>
+          <th>Attribute</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>id</td>
+          <td>Unique identifier</td>
+        </tr>
+        <tr>
+          <td>class</td>
+          <td>CSS class for styling</td>
+        </tr>
+        <tr>
+          <td>style</td>
+          <td>Inline CSS styling</td>
+        </tr>
+        <tr>
+          <td>title</td>
+          <td>Tooltip on hover</td>
+        </tr>
+        <tr>
+          <td>lang</td>
+          <td>Language of content</td>
+        </tr>
+        <tr>
+          <td>dir</td>
+          <td>Text direction (`ltr` or `rtl`)</td>
+        </tr>
+        <tr>
+          <td>hidden</td>
+          <td>Hides the nav element</td>
+        </tr>
+        <tr>
+          <td>tabindex</td>
+          <td>Keyboard navigation order</td>
+        </tr>
+        <tr>
+          <td>accesskey</td>
+          <td>Keyboard shortcut</td>
+        </tr>
+        <tr>
+          <td>draggable</td>
+          <td>Whether element can be dragged</td>
+        </tr>
+        <tr>
+          <td>contenteditable</td>
+          <td>Whether content is editable</td>
+        </tr>
+        <tr>
+          <td>data-*</td>
+          <td>Custom data attributes for JavaScript</td>
+        </tr>
+      </table>
+
+      <h2>2. ARIA Attributes</h2>
+      <table border="1">
+        <tr>
+          <th>Attribute</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>role="navigation"</td>
+          <td>Defines semantic role as navigation</td>
+        </tr>
+        <tr>
+          <td>aria-label</td>
+          <td>Gives an accessible name to the nav block</td>
+        </tr>
+        <tr>
+          <td>aria-labelledby</td>
+          <td>Points to a heading that labels this nav</td>
+        </tr>
+        <tr>
+          <td>aria-describedby</td>
+          <td>Points to element describing this nav</td>
+        </tr>
+      </table>
+    </div>
+    <div>
+      <h1>aside element</h1>
+      <p>
+        The <code>&lt;aside&gt;</code> element represents content that is
+        tangentially related to the main content. Common uses include sidebars,
+        pull quotes, related links, ads, etc.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;article&gt;
+  &lt;h2&gt;Main Content&lt;/h2&gt;
+  &lt;p&gt;This is the main article content.&lt;/p&gt;
+
+  &lt;aside&gt;
+    &lt;h3&gt;Did You Know?&lt;/h3&gt;
+    &lt;p&gt;This tip complements the main article.&lt;/p&gt;
+  &lt;/aside&gt;
+&lt;/article&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+
+      <p>
+        The <code>&lt;aside&gt;</code> element supports all
+        <a href="#global-attributes">Global Attributes</a> and may use
+        <a href="#aria-attributes">ARIA Attributes</a> for accessibility.
+      </p>
+    </div>
+    <div>
+      <h1>heading elements (&lt;h1&gt; to &lt;h6&gt;)</h1>
+      <p>
+        The <code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code> elements define
+        section headings. <code>&lt;h1&gt;</code> is the most important
+        (typically the page title), and <code>&lt;h6&gt;</code> is the least
+        important. These elements help structure content and improve
+        accessibility and SEO.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;h1&gt;Main Title&lt;/h1&gt;
+&lt;h2&gt;Section Heading&lt;/h2&gt;
+&lt;h3&gt;Subsection Heading&lt;/h3&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        All heading elements support
+        <a href="#global-attributes">Global Attributes</a> and may use
+        <a href="#aria-attributes">ARIA Attributes</a> for accessibility (e.g.,
+        labeling sections).
+      </p>
+
+      <p>
+        These elements do not have any unique or additional attributes beyond
+        global and ARIA attributes.
+      </p>
+    </div>
+
+    <div>
+      <h1>hgroup element</h1>
+      <p>
+        The <code>&lt;hgroup&gt;</code> element groups a set of
+        <code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code> headings when a
+        heading has multiple levels (like a title and subtitle). It helps
+        indicate that these headings belong together as a single heading.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;hgroup&gt;
+  &lt;h1&gt;Main Title&lt;/h1&gt;
+  &lt;h2&gt;Subtitle&lt;/h2&gt;
+&lt;/hgroup&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        The <code>&lt;hgroup&gt;</code> element supports all
+        <a href="#global-attributes">Global Attributes</a> and may use
+        <a href="#aria-attributes">ARIA Attributes</a> for accessibility.
+      </p>
+
+      <p>
+        There are no unique or additional attributes specific to
+        <code>&lt;hgroup&gt;</code>.
+      </p>
+    </div>
+    <div>
+      <h1>header element</h1>
+      <p>
+        The <code>&lt;header&gt;</code> element represents introductory content
+        or a group of navigational aids for its nearest ancestor sectioning
+        content or the whole page. It often contains headings, logo, search
+        forms, or navigation.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;header&gt;
+  &lt;h1&gt;Website Title&lt;/h1&gt;
+  &lt;nav&gt;...navigation links...&lt;/nav&gt;
+&lt;/header&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all
+        <a href="#global-attributes">Global Attributes</a> and may use
+        <a href="#aria-attributes">ARIA Attributes</a>.
+      </p>
+
+      <p>No unique attributes specific to <code>&lt;header&gt;</code>.</p>
+    </div>
+
+    <div>
+      <h1>footer element</h1>
+      <p>
+        The <code>&lt;footer&gt;</code> element represents the footer for its
+        nearest sectioning content or the page. It typically contains
+        information like author info, copyright, links, or contact info.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;footer&gt;
+  &lt;p&gt;© 2025 Your Company&lt;/p&gt;
+  &lt;nav&gt;...footer links...&lt;/nav&gt;
+&lt;/footer&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all
+        <a href="#global-attributes">Global Attributes</a> and may use
+        <a href="#aria-attributes">ARIA Attributes</a>.
+      </p>
+
+      <p>No unique attributes specific to <code>&lt;footer&gt;</code>.</p>
+    </div>
+
+    <div>
+      <h1>address element</h1>
+      <p>
+        The <code>&lt;address&gt;</code> element contains contact information
+        for its nearest article, sectioning content, or body element. It usually
+        holds author or owner contact details.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;address&gt;
+  Contact us at &lt;a href="mailto:support@example.com"&gt;support@example.com&lt;/a&gt;
+&lt;/address&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all
+        <a href="#global-attributes">Global Attributes</a> and may use
+        <a href="#aria-attributes">ARIA Attributes</a>.
+      </p>
+
+      <p>No unique attributes specific to <code>&lt;address&gt;</code>.</p>
+    </div>
+    <div>
+      <h1>p element</h1>
+      <p>
+        The <code>&lt;p&gt;</code> element represents a paragraph of text. It is
+        one of the most common block-level elements for containing textual
+        content.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;p&gt;This is a paragraph of text.&lt;/p&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all
+        <a href="#global-attributes">Global Attributes</a> and may use
+        <a href="#aria-attributes">ARIA Attributes</a>.
+      </p>
+
+      <p>No unique attributes specific to <code>&lt;p&gt;</code>.</p>
+    </div>
+
+    <div>
+      <h1>hr element</h1>
+      <p>
+        The <code>&lt;hr&gt;</code> element represents a thematic break between
+        paragraph-level elements, typically rendered as a horizontal line.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;p&gt;Paragraph before the break.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;Paragraph after the break.&lt;/p&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all
+        <a href="#global-attributes">Global Attributes</a> and may use
+        <a href="#aria-attributes">ARIA Attributes</a>.
+      </p>
+
+      <p>No unique attributes specific to <code>&lt;hr&gt;</code>.</p>
+    </div>
+
+    <div>
+      <h1>pre element</h1>
+      <p>
+        The <code>&lt;pre&gt;</code> element represents preformatted text, which
+        preserves whitespace and line breaks. It is commonly used for code
+        blocks or text that requires exact formatting.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;pre&gt;
+  function hello() {
+    console.log('Hello, world!');
+  }
+&lt;/pre&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all
+        <a href="#global-attributes">Global Attributes</a> and may use
+        <a href="#aria-attributes">ARIA Attributes</a>.
+      </p>
+
+      <p>No unique attributes specific to <code>&lt;pre&gt;</code>.</p>
+    </div>
+
+    <div>
+      <h1>blockquote element</h1>
+      <p>
+        The <code>&lt;blockquote&gt;</code> element is used for indicating
+        extended quotations from another source. It is use to add extended
+        quotation.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;blockquote cite="https://www.example.com/source"&gt;
+  This is a quote from another source.
+&lt;/blockquote&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all
+        <a href="#global-attributes">Global Attributes</a> and may use
+        <a href="#aria-attributes">ARIA Attributes</a>.
+      </p>
+
+      <table border="1">
+        <tr>
+          <th>Attribute</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>cite</td>
+          <td>URL of the source of the quotation</td>
+        </tr>
+      </table>
+    </div>
+
+    <div>
+      <h1>ol element</h1>
+      <p>
+        The <code>&lt;ol&gt;</code> element represents an ordered list of items.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;ol&gt;
+  &lt;li&gt;First item&lt;/li&gt;
+  &lt;li&gt;Second item&lt;/li&gt;
+  &lt;li&gt;Third item&lt;/li&gt;
+&lt;/ol&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all
+        <a href="#global-attributes">Global Attributes</a> and may use
+        <a href="#aria-attributes">ARIA Attributes</a>.
+      </p>
+
+      <table border="1">
+        <tr>
+          <th>Attribute</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>reversed</td>
+          <td>Specifies that the list order should be descending</td>
+        </tr>
+        <tr>
+          <td>start</td>
+          <td>Specifies the starting value of the list (number)</td>
+        </tr>
+        <tr>
+          <td>type <small>(deprecated)</small></td>
+          <td>
+            Specifies the kind of marker to use (e.g., '1', 'A', 'a', 'I', 'i')
+          </td>
+        </tr>
+      </table>
+    </div>
+
+    <div>
+      <h1>ul element</h1>
+      <p>
+        The <code>&lt;ul&gt;</code> element represents an unordered list of
+        items.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;ul&gt;
+  &lt;li&gt;Item one&lt;/li&gt;
+  &lt;li&gt;Item two&lt;/li&gt;
+  &lt;li&gt;Item three&lt;/li&gt;
+&lt;/ul&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all
+        <a href="#global-attributes">Global Attributes</a> and may use
+        <a href="#aria-attributes">ARIA Attributes</a>.
+      </p>
+
+      <p>No unique attributes specific to <code>&lt;ul&gt;</code>.</p>
+    </div>
+
+    <div>
+      <h1>menu element</h1>
+      <p>
+        The <code>&lt;menu&gt;</code> element represents a list of commands or
+        options — like a context menu or toolbar. It can also represent a list
+        of links.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;menu&gt;
+  &lt;li&gt;&lt;button&gt;Save&lt;/button&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;button&gt;Delete&lt;/button&gt;&lt;/li&gt;
+&lt;/menu&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all
+        <a href="#global-attributes">Global Attributes</a> and may use
+        <a href="#aria-attributes">ARIA Attributes</a>.
+      </p>
+
+      <p>
+        No unique attributes specific to <code>&lt;menu&gt;</code> in HTML5.
+      </p>
+    </div>
+
+    <div>
+      <h1>dl element</h1>
+      <p>
+        The <code>&lt;dl&gt;</code> element is used to create a list of terms
+        and their descriptions.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;dl&gt;
+  &lt;dt&gt;HTML&lt;/dt&gt;
+  &lt;dd&gt;A markup language for web pages.&lt;/dd&gt;
+
+  &lt;dt&gt;CSS&lt;/dt&gt;
+  &lt;dd&gt;Used to style HTML elements.&lt;/dd&gt;
+&lt;/dl&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. No unique attributes.
+      </p>
+    </div>
+    <div>
+      <h1>dt element</h1>
+      <p>
+        The <code>&lt;dt&gt;</code> element defines the term (or name) in a
+        description list. It is followed by a <code>&lt;dd&gt;</code>.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;dt&gt;JavaScript&lt;/dt&gt;
+&lt;dd&gt;A programming language for the web.&lt;/dd&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. No unique attributes.
+      </p>
+    </div>
+    <div>
+      <h1>dd element</h1>
+      <p>
+        The <code>&lt;dd&gt;</code> element gives the description or explanation
+        of a <code>&lt;dt&gt;</code> term.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;dt&gt;URL&lt;/dt&gt;
+&lt;dd&gt;A web address like https://example.com&lt;/dd&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. No unique attributes.
+      </p>
+    </div>
+
+    <div>
+      <h1>figure element</h1>
+      <p>
+        The <code>&lt;figure&gt;</code> element is used to group media content
+        (like images, videos, charts) with a caption. It's often used for
+        illustrations or diagrams.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;figure&gt;
+  &lt;img src="photo.jpg" alt="Nature"&gt;
+  &lt;figcaption&gt;A peaceful mountain view.&lt;/figcaption&gt;
+&lt;/figure&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. No unique attributes.
+      </p>
+    </div>
+    <div>
+      <h1>figcaption element</h1>
+      <p>
+        The <code>&lt;figcaption&gt;</code> element provides a caption or
+        description for the <code>&lt;figure&gt;</code> element. It can appear
+        before or after the media content.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;figure&gt;
+  &lt;figcaption&gt;Team celebrating a win&lt;/figcaption&gt;
+  &lt;img src="team.jpg" alt="Celebration photo"&gt;
+&lt;/figure&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. No unique attributes.
+      </p>
+    </div>
+    <div>
+      <h1>main element</h1>
+      <p>
+        The <code>&lt;main&gt;</code> element represents the main content of the
+        page. It should contain content unique to the page (not repeated like
+        navbars or footers). Only one <code>&lt;main&gt;</code> should be used
+        per page.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;main&gt;
+  &lt;h1&gt;Welcome to Our Website&lt;/h1&gt;
+  &lt;p&gt;Here you'll find all our latest updates.&lt;/p&gt;
+&lt;/main&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. No unique attributes.
+      </p>
+    </div>
+    <div>
+      <h1>search element</h1>
+      <p>
+        The <code>&lt;search&gt;</code> element was proposed to group
+        search-related content (like a search form), but it is
+        <strong>not a standard HTML element</strong>. Most developers use
+        <code>&lt;form role="search"&gt;</code> instead.
+      </p>
+
+      <h2>Recommended Alternative</h2>
+      <pre>
+&lt;form role="search"&gt;
+  &lt;input type="search" name="q" placeholder="Search..."&gt;
+&lt;/form&gt;
+  </pre
+      >
+
+      <h2>Note</h2>
+      <p>
+        The <code>&lt;search&gt;</code> element is not supported in all browsers
+        and has no official attributes. It's better to use semantic roles like
+        <code>role="search"</code> on a form.
+      </p>
+    </div>
+    <div>
+      <h1>div element</h1>
+      <p>
+        The <code>&lt;div&gt;</code> element is a generic container used to
+        group other elements. It has no meaning on its own and is often used
+        with CSS or JavaScript.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;div class="card"&gt;
+  &lt;h2&gt;Card Title&lt;/h2&gt;
+  &lt;p&gt;This is a card description.&lt;/p&gt;
+&lt;/div&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. No unique attributes.
+      </p>
+    </div>
+
+    <div>
+      <h1>a element</h1>
+      <p>
+        The <code>&lt;a&gt;</code> element creates a hyperlink you can click to
+        go somewhere (another page, section, or file).
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;a href="https://www.example.com" target="_blank"&gt;Visit Example&lt;/a&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. Below are attributes
+        specific to <code>&lt;a&gt;</code>:
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>href</code></td>
+            <td>The URL or link location (where the link goes).</td>
+          </tr>
+          <tr>
+            <td><code>target</code></td>
+            <td>Where to open the link (e.g. same tab, new tab).</td>
+          </tr>
+          <tr>
+            <td><code>rel</code></td>
+            <td>
+              Relationship between current page and the linked page (e.g.
+              “noopener”).
+            </td>
+          </tr>
+          <tr>
+            <td><code>download</code></td>
+            <td>
+              Suggests that the link should download a file instead of navigate.
+            </td>
+          </tr>
+          <tr>
+            <td><code>hrefLang</code></td>
+            <td>Language of the linked resource (for e.g. “en”, “fr”).</td>
+          </tr>
+          <tr>
+            <td><code>type</code></td>
+            <td>
+              Media type (MIME) of the linked resource (e.g. “text/html”).
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>em element</h1>
+      <p>
+        The <code>&lt;em&gt;</code> element emphasizes text, often shown in
+        italics.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+This is an &lt;em&gt;important&lt;/em&gt; note.
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. It has no unique
+        attributes.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- No unique attributes -->
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>strong element</h1>
+      <p>
+        The <code>&lt;strong&gt;</code> element gives strong importance to text,
+        often shown in bold.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+This is a &lt;strong&gt;warning&lt;/strong&gt; message.
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. It has no unique
+        attributes.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- No unique attributes -->
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>small element</h1>
+      <p>
+        The <code>&lt;small&gt;</code> element makes the text smaller, often for
+        side comments or fine print.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+This is normal. &lt;small&gt;This is small &amp; fine print.&lt;/small&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. It has no unique
+        attributes.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- No unique attributes -->
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>s element</h1>
+      <p>
+        The <code>&lt;s&gt;</code> element marks text that is no longer correct
+        or relevant (strikethrough).
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+This is normal. &lt;s&gt;This is old text&lt;/s&gt; and this is new.
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. No unique attributes.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- No unique attributes -->
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>cite element</h1>
+      <p>
+        The <code>&lt;cite&gt;</code> element is used to mark a reference to a
+        work (book, article, etc.).
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+According to &lt;cite&gt;The Great Gatsby&lt;/cite&gt;, things were not as they seemed.
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. No unique attributes.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- No unique attributes -->
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>q element</h1>
+      <p>
+        The <code>&lt;q&gt;</code> element is for short inline quotations.
+        Browsers usually add quotation marks automatically.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+She said, &lt;q&gt;Hello, how are you?&lt;/q&gt; before leaving.
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. Below is a unique
+        attribute:
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>cite</code></td>
+            <td>URL pointing to the source of the quote.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>dfn element</h1>
+      <p>
+        The <code>&lt;dfn&gt;</code> element marks the defining instance of a
+        term (first definition).
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+The term &lt;dfn&gt;API&lt;/dfn&gt; means Application Programming Interface.
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. No unique attributes.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- No unique attributes -->
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <h1>abbr element</h1>
+      <p>
+        The <code>&lt;abbr&gt;</code> element marks an abbreviation or acronym.
+        You can show full meaning on hover.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;abbr title="HyperText Markup Language"&gt;HTML&lt;/abbr&gt; is used to build web pages.
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. Below is its unique
+        attribute:
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>title</code></td>
+            <td>
+              The full text or meaning of the abbreviation (shown as tooltip).
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>ruby element</h1>
+      <p>
+        The <code>&lt;ruby&gt;</code> element is used to show pronunciation or
+        annotations, often in East Asian text (with <code>&lt;rt&gt;</code> and
+        <code>&lt;rp&gt;</code> inside).
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;ruby&gt;
+  漢 &lt;rt&gt;かん&lt;/rt&gt;
+  字 &lt;rt&gt;じ&lt;/rt&gt;
+&lt;/ruby&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. No unique attributes
+        (but inside you use <code>&lt;rt&gt;</code>,
+        <code>&lt;rp&gt;</code> etc.).
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- No unique attributes -->
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>rt element</h1>
+      <p>
+        The <code>&lt;rt&gt;</code> element shows pronunciation or explanation
+        for a character inside a <code>&lt;ruby&gt;</code> element.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;ruby&gt;漢&lt;rt&gt;かん&lt;/rt&gt;&lt;/ruby&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. No unique attributes.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- None -->
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>rp element</h1>
+      <p>
+        The <code>&lt;rp&gt;</code> element provides fallback parentheses for
+        browsers that don’t support the <code>&lt;ruby&gt;</code> element.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;ruby&gt;漢&lt;rp&gt;(&lt;/rp&gt;&lt;rt&gt;かん&lt;/rt&gt;&lt;rp&gt;)&lt;/rp&gt;&lt;/ruby&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. No unique attributes.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- None -->
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <h1>data element</h1>
+      <p>
+        The <code>&lt;data&gt;</code> element links a machine-readable value
+        with some text.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;data value="20250925"&gt;September 25, 2025&lt;/data&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. Has one unique
+        attribute:
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>value</code></td>
+            <td>Machine-readable value related to the text.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>time element</h1>
+      <p>
+        The <code>&lt;time&gt;</code> element represents a date or time, often
+        with a machine-readable value.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;time datetime="2025-09-25T14:00"&gt;2 PM on September 25, 2025&lt;/time&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. Has one unique
+        attribute:
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>datetime</code></td>
+            <td>Machine-readable date/time in ISO format.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>code element</h1>
+      <p>
+        The <code>&lt;code&gt;</code> element is for showing computer code or
+        programming text.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+Here is some code: &lt;code&gt;console.log('Hello');&lt;/code&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. No unique attributes.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- None -->
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>var element</h1>
+      <p>
+        The <code>&lt;var&gt;</code> element shows a variable or placeholder in
+        mathematical or programming text.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+The formula is &lt;var&gt;x&lt;/var&gt; + 5 = 10.
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. No unique attributes.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- None -->
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>samp element</h1>
+      <p>
+        The <code>&lt;samp&gt;</code> element shows sample output from a
+        computer program or script.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+Program says: &lt;samp&gt;Error: File not found.&lt;/samp&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. No unique attributes.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- None -->
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>kbd element</h1>
+      <p>
+        The <code>&lt;kbd&gt;</code> element represents user keyboard input.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+Press &lt;kbd&gt;Ctrl&lt;/kbd&gt; + &lt;kbd&gt;S&lt;/kbd&gt; to save.
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. No unique attributes.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- None -->
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>sub and sup elements</h1>
+      <p>
+        The <code>&lt;sub&gt;</code> element shows text as subscript (below
+        normal line). The <code>&lt;sup&gt;</code> element shows text as
+        superscript (above normal line).
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+H&lt;sub&gt;2&lt;/sub&gt;O is water. E = mc&lt;sup&gt;2&lt;/sup&gt; is Einstein’s formula.
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. No unique attributes.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- None -->
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <h1>i element</h1>
+      <p>
+        The <code>&lt;i&gt;</code> element is for text in an alternate voice or
+        mood, like foreign words or technical terms, usually shown in italics.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+This is an &lt;i&gt;italic&lt;/i&gt; word or a foreign term like &lt;i&gt;déjà vu&lt;/i&gt;.
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. No unique attributes.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- None -->
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>b element</h1>
+      <p>
+        The <code>&lt;b&gt;</code> element makes text visually bold **without**
+        adding extra meaning (used for keywords, names, etc.).
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+Please read the &lt;b&gt;important&lt;/b&gt; notes carefully.
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports all <a href="#global-attributes">Global Attributes</a> and
+        <a href="#aria-attributes">ARIA Attributes</a>. No unique attributes.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>u element</h1>
+      <p>
+        The <code>&lt;u&gt;</code> element underlines text. Often used to mark
+        misspelled words or styled inline text.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+He was wearing a &lt;u&gt;blue&lt;/u&gt; shirt.
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports all global and ARIA attributes. No unique ones.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div>
+      <h1>mark element</h1>
+      <p>
+        The <code>&lt;mark&gt;</code> element highlights text (usually yellow),
+        to show relevance or match.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+Search result: This is a &lt;mark&gt;highlighted&lt;/mark&gt; word.
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>No unique attributes. Supports global and ARIA attributes.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>bdi element</h1>
+      <p>
+        The <code>&lt;bdi&gt;</code> (Bi-Directional Isolation) element keeps
+        text direction independent from its surroundings. Useful for names or
+        user input.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;bdi&gt;مرحبا&lt;/bdi&gt; logged in.
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>No unique attributes. Supports global and ARIA attributes.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div>
+      <h1>bdo element</h1>
+      <p>
+        The <code>&lt;bdo&gt;</code> (Bi-Directional Override) element forces
+        the direction of text, like right-to-left or left-to-right.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;bdo dir="rtl"&gt;Hello&lt;/bdo&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Has one important attribute:</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>dir</code></td>
+            <td>
+              Text direction: "ltr" for left-to-right or "rtl" for
+              right-to-left.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>span element</h1>
+      <p>
+        The <code>&lt;span&gt;</code> element is a generic inline container for
+        text, mostly used with CSS or JavaScript to style parts of text.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+Hello &lt;span style="color: red;"&gt;world&lt;/span&gt;!
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>No unique attributes. Supports global and ARIA attributes.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div>
+      <h1>br element</h1>
+      <p>
+        The <code>&lt;br&gt;</code> element creates a line break in text, like
+        pressing "Enter".
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+Line 1&lt;br&gt;Line 2
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        No unique attributes. Supports global and ARIA attributes. It is a
+        self-closing tag.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>wbr element</h1>
+      <p>
+        The <code>&lt;wbr&gt;</code> (Word Break Opportunity) element tells the
+        browser it’s okay to break a word at that spot if needed.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+ThisIsA&lt;wbr&gt;VeryLongWord
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        No unique attributes. Supports global and ARIA attributes. It is a
+        self-closing tag.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>ins element</h1>
+      <p>
+        The <code>&lt;ins&gt;</code> element is used to show
+        <strong>new text that was added</strong> to a document. Browsers usually
+        show it with an underline.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+This is <ins>newly added</ins> content.
+  </pre>
+
+      <h2>Attributes</h2>
+      <p>
+        Supports global and ARIA attributes. It also has two special attributes:
+        <code>cite</code> and <code>datetime</code>.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>cite</code></td>
+            <td>
+              A link (URL) to a page that explains why this text was added.
+            </td>
+          </tr>
+          <tr>
+            <td><code>datetime</code></td>
+            <td>The date and time when the text was added.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>del element</h1>
+      <p>
+        The <code>&lt;del&gt;</code> element shows deleted (removed) content. It
+        is often displayed with a line through it and used in revisions to track
+        removed text.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+This is <del>old</del> content.
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports global and ARIA attributes. Also has two unique attributes:
+        <code>cite</code> and <code>datetime</code>.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>cite</code></td>
+            <td>
+              URL explaining where the deletion came from or why it happened.
+            </td>
+          </tr>
+          <tr>
+            <td><code>datetime</code></td>
+            <td>Date and time when the content was deleted (ISO format).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>picture element</h1>
+      <p>
+        The <code>&lt;picture&gt;</code> element is used to show
+        <strong>different images for different screen sizes or devices</strong>.
+        It helps with responsive images and is used with
+        <code>&lt;source&gt;</code> and <code>&lt;img&gt;</code>.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;picture&gt;
+  &lt;source media="(max-width: 600px)" srcset="small.jpg"&gt;
+  &lt;source media="(min-width: 601px)" srcset="large.jpg"&gt;
+  &lt;img src="fallback.jpg" alt="Example image"&gt;
+&lt;/picture&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        The <code>&lt;picture&gt;</code> element has
+        <strong>no unique attributes</strong>. It supports global and ARIA
+        attributes.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div>
+      <h1>source element</h1>
+      <p>
+        The <code>&lt;source&gt;</code> element is used
+        <strong>inside &lt;picture&gt; or &lt;audio&gt;/&lt;video&gt;</strong>
+        to provide different media files. It helps the browser pick the best
+        file based on screen size, format, or connection.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;picture&gt;
+  &lt;source media="(max-width: 600px)" srcset="small.jpg"&gt;
+  &lt;source media="(min-width: 601px)" srcset="large.jpg"&gt;
+  &lt;img src="fallback.jpg" alt="Example image"&gt;
+&lt;/picture&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Has a few useful attributes. It’s a
+        <strong>self-closing tag</strong> (no closing tag needed).
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>src</code></td>
+            <td>The path to the media file (used in audio/video).</td>
+          </tr>
+          <tr>
+            <td><code>srcset</code></td>
+            <td>
+              The image file(s) for different screen sizes or resolutions.
+            </td>
+          </tr>
+          <tr>
+            <td><code>media</code></td>
+            <td>Defines when to use this file (like max-width for screens).</td>
+          </tr>
+          <tr>
+            <td><code>type</code></td>
+            <td>The file type (like image/jpeg or video/mp4).</td>
+          </tr>
+          <tr>
+            <td><code>sizes</code></td>
+            <td>Optional hint for image display size.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>img element</h1>
+      <p>
+        The <code>&lt;img&gt;</code> element is used to
+        <strong>display images on the page</strong>. It must include the
+        <code>src</code> and <code>alt</code> attributes.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;img src="photo.jpg" alt="A scenic mountain view"&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        The <code>&lt;img&gt;</code> tag has several important attributes and is
+        a <strong>self-closing tag</strong>.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>src</code></td>
+            <td>The path (URL) to the image file.</td>
+          </tr>
+          <tr>
+            <td><code>alt</code></td>
+            <td>
+              Text to show if the image can't load (important for
+              accessibility).
+            </td>
+          </tr>
+          <tr>
+            <td><code>width</code></td>
+            <td>Width of the image in pixels (or %).</td>
+          </tr>
+          <tr>
+            <td><code>height</code></td>
+            <td>Height of the image in pixels (or %).</td>
+          </tr>
+          <tr>
+            <td><code>loading</code></td>
+            <td>
+              Helps control image loading: <code>lazy</code> or
+              <code>eager</code>.
+            </td>
+          </tr>
+          <tr>
+            <td><code>srcset</code></td>
+            <td>List of different images for different screen sizes.</td>
+          </tr>
+          <tr>
+            <td><code>sizes</code></td>
+            <td>Defines image display size depending on screen.</td>
+          </tr>
+          <tr>
+            <td><code>crossorigin</code></td>
+            <td>For loading images from other domains with CORS settings.</td>
+          </tr>
+          <tr>
+            <td><code>referrerpolicy</code></td>
+            <td>Controls what referrer info to send when loading the image.</td>
+          </tr>
+          <tr>
+            <td><code>decoding</code></td>
+            <td>
+              Controls how the browser decodes the image (auto, async, sync).
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>iframe element</h1>
+      <p>
+        The <code>&lt;iframe&gt;</code> element is used to
+        <strong>show another webpage inside your webpage</strong>. It acts like
+        a small window to another site or page.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;iframe src="https://example.com" width="400" height="300" title="Example Page"&gt;
+  Your browser does not support iframes.
+&lt;/iframe&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports global and ARIA attributes. Below are the most common specific
+        attributes.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>src</code></td>
+            <td>URL of the page to display inside the iframe.</td>
+          </tr>
+          <tr>
+            <td><code>width</code></td>
+            <td>Width of the iframe (in pixels or %).</td>
+          </tr>
+          <tr>
+            <td><code>height</code></td>
+            <td>Height of the iframe (in pixels or %).</td>
+          </tr>
+          <tr>
+            <td><code>title</code></td>
+            <td>Description for screen readers and accessibility tools.</td>
+          </tr>
+          <tr>
+            <td><code>allowfullscreen</code></td>
+            <td>Lets the iframe content go full screen (true/false).</td>
+          </tr>
+          <tr>
+            <td><code>sandbox</code></td>
+            <td>Limits what the iframe can do (for safety).</td>
+          </tr>
+          <tr>
+            <td><code>allow</code></td>
+            <td>Gives permissions to the iframe (like camera, microphone).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>embed element</h1>
+      <p>
+        The <code>&lt;embed&gt;</code> element is used to
+        <strong>add external content like videos, PDFs, or plugins</strong> to
+        your page. It is a self-closing tag.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;embed src="file.pdf" type="application/pdf" width="500" height="400"&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        This element has a few important attributes. It also supports global
+        attributes.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>src</code></td>
+            <td>URL of the file to embed (like PDF, video, etc.).</td>
+          </tr>
+          <tr>
+            <td><code>type</code></td>
+            <td>The media type (like video/mp4, application/pdf).</td>
+          </tr>
+          <tr>
+            <td><code>width</code></td>
+            <td>Width of the embedded content.</td>
+          </tr>
+          <tr>
+            <td><code>height</code></td>
+            <td>Height of the embedded content.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <h1>object element</h1>
+      <p>
+        The <code>&lt;object&gt;</code> element is used to
+        <strong>embed files like images, videos, or other webpages</strong>. It
+        can also contain fallback content if the file doesn't load.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;object data="file.pdf" type="application/pdf" width="500" height="400"&gt;
+  Your browser does not support embedded PDFs.
+&lt;/object&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. These are the most used ones:</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>data</code></td>
+            <td>URL of the file or page to embed.</td>
+          </tr>
+          <tr>
+            <td><code>type</code></td>
+            <td>The file type (like image/png, video/mp4, application/pdf).</td>
+          </tr>
+          <tr>
+            <td><code>width</code></td>
+            <td>How wide the object should be.</td>
+          </tr>
+          <tr>
+            <td><code>height</code></td>
+            <td>How tall the object should be.</td>
+          </tr>
+          <tr>
+            <td><code>name</code></td>
+            <td>Used to give the object a name (for scripts or forms).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>video element</h1>
+      <p>
+        The <code>&lt;video&gt;</code> element is used to
+        <strong>show videos on your webpage</strong>. It supports multiple
+        sources and can include captions with <code>&lt;track&gt;</code>.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;video width="640" height="360" controls&gt;
+  &lt;source src="video.mp4" type="video/mp4"&gt;
+  &lt;source src="video.webm" type="video/webm"&gt;
+  Your browser does not support videos.
+&lt;/video&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. Common ones are listed below:</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>src</code></td>
+            <td>Video file path (if not using &lt;source&gt;).</td>
+          </tr>
+          <tr>
+            <td><code>controls</code></td>
+            <td>Shows video controls (play, pause, etc.).</td>
+          </tr>
+          <tr>
+            <td><code>autoplay</code></td>
+            <td>Start playing automatically.</td>
+          </tr>
+          <tr>
+            <td><code>loop</code></td>
+            <td>Start again when video ends.</td>
+          </tr>
+          <tr>
+            <td><code>muted</code></td>
+            <td>Start without sound.</td>
+          </tr>
+          <tr>
+            <td><code>poster</code></td>
+            <td>Image to show before the video plays.</td>
+          </tr>
+          <tr>
+            <td><code>preload</code></td>
+            <td>Tell browser whether to load video early.</td>
+          </tr>
+          <tr>
+            <td><code>width</code></td>
+            <td>Video width.</td>
+          </tr>
+          <tr>
+            <td><code>height</code></td>
+            <td>Video height.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>audio element</h1>
+      <p>
+        The <code>&lt;audio&gt;</code> element is used to
+        <strong>play sound or music in a webpage</strong>. You can use multiple
+        sources for different formats.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;audio controls&gt;
+  &lt;source src="sound.mp3" type="audio/mpeg"&gt;
+  &lt;source src="sound.ogg" type="audio/ogg"&gt;
+  Your browser does not support audio.
+&lt;/audio&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports global and ARIA attributes. Key audio-related ones are below:
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>src</code></td>
+            <td>Audio file path (if not using &lt;source&gt;).</td>
+          </tr>
+          <tr>
+            <td><code>controls</code></td>
+            <td>Shows audio player controls.</td>
+          </tr>
+          <tr>
+            <td><code>autoplay</code></td>
+            <td>Play automatically when page loads.</td>
+          </tr>
+          <tr>
+            <td><code>loop</code></td>
+            <td>Repeat audio when it finishes.</td>
+          </tr>
+          <tr>
+            <td><code>muted</code></td>
+            <td>Start with sound off.</td>
+          </tr>
+          <tr>
+            <td><code>preload</code></td>
+            <td>Hint to browser about preloading (auto, metadata, none).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>track element</h1>
+      <p>
+        The <code>&lt;track&gt;</code> element is used inside
+        <code>&lt;video&gt;</code> or <code>&lt;audio&gt;</code> to
+        <strong>add subtitles, captions, or other text tracks</strong>.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;video controls&gt;
+  &lt;source src="video.mp4" type="video/mp4"&gt;
+  &lt;track src="captions.vtt" kind="captions" srclang="en" label="English" default&gt;
+&lt;/video&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global attributes. It is a self-closing tag.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>src</code></td>
+            <td>Path to the track file (usually .vtt).</td>
+          </tr>
+          <tr>
+            <td><code>kind</code></td>
+            <td>Type of track (subtitles, captions, descriptions).</td>
+          </tr>
+          <tr>
+            <td><code>srclang</code></td>
+            <td>Language of the track (e.g. "en" for English).</td>
+          </tr>
+          <tr>
+            <td><code>label</code></td>
+            <td>Name shown in player for the track.</td>
+          </tr>
+          <tr>
+            <td><code>default</code></td>
+            <td>Makes this the default track.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <h1>map element</h1>
+      <p>
+        The <code>&lt;map&gt;</code> element defines a
+        <strong>clickable image map</strong>. It groups clickable areas inside
+        an image.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;img src="planets.jpg" usemap="#planetmap" alt="Planets"&gt;
+
+&lt;map name="planetmap"&gt;
+  &lt;area shape="circle" coords="90,58,3" href="mercury.html" alt="Mercury"&gt;
+  &lt;area shape="circle" coords="124,58,8" href="venus.html" alt="Venus"&gt;
+&lt;/map&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. Main attribute:</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>name</code></td>
+            <td>Name used to connect with an image's <code>usemap</code>.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>area element</h1>
+      <p>
+        The <code>&lt;area&gt;</code> element defines a
+        <strong>clickable area inside a map</strong>. It is used only inside a
+        <code>&lt;map&gt;</code>.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;map name="planetmap"&gt;
+  &lt;area shape="rect" coords="34,44,270,350" href="mercury.html" alt="Mercury"&gt;
+  &lt;area shape="circle" coords="90,58,3" href="venus.html" alt="Venus"&gt;
+&lt;/map&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. Important attributes:</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>shape</code></td>
+            <td>Shape of the clickable area (rect, circle, poly, default).</td>
+          </tr>
+          <tr>
+            <td><code>coords</code></td>
+            <td>Coordinates that define the area shape.</td>
+          </tr>
+          <tr>
+            <td><code>href</code></td>
+            <td>URL to go when this area is clicked.</td>
+          </tr>
+          <tr>
+            <td><code>alt</code></td>
+            <td>Text shown if image can’t load or for screen readers.</td>
+          </tr>
+          <tr>
+            <td><code>target</code></td>
+            <td>Where to open the linked page (new tab, same tab).</td>
+          </tr>
+          <tr>
+            <td><code>download</code></td>
+            <td>Suggests downloading the linked file.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <h1>table element</h1>
+      <p>
+        The <code>&lt;table&gt;</code> element is used to
+        <strong>show data in rows and columns</strong>. It organizes information
+        in a grid format.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;table border="1"&gt;
+  &lt;tr&gt;
+    &lt;th&gt;Name&lt;/th&gt;
+    &lt;th&gt;Age&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Alice&lt;/td&gt;
+    &lt;td&gt;25&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Bob&lt;/td&gt;
+    &lt;td&gt;30&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. Common attributes:</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>border</code></td>
+            <td>
+              Shows border around the table (not recommended, better with CSS).
+            </td>
+          </tr>
+          <tr>
+            <td><code>summary</code></td>
+            <td>
+              Description of the table for screen readers (deprecated, use
+              <code>caption</code> and ARIA).
+            </td>
+          </tr>
+          <tr>
+            <td><code>width</code></td>
+            <td>Width of the table.</td>
+          </tr>
+          <tr>
+            <td><code>cellpadding</code></td>
+            <td>Space inside each cell (better with CSS).</td>
+          </tr>
+          <tr>
+            <td><code>cellspacing</code></td>
+            <td>Space between cells (better with CSS).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>caption element</h1>
+      <p>
+        The <code>&lt;caption&gt;</code> element adds a
+        <strong>title or description</strong> to a table. It helps explain what
+        the table is about.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;table border="1"&gt;
+  &lt;caption&gt;User Information&lt;/caption&gt;
+  &lt;tr&gt;
+    &lt;th&gt;Name&lt;/th&gt;
+    &lt;th&gt;Age&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Alice&lt;/td&gt;
+    &lt;td&gt;25&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>No unique attributes. Supports global and ARIA attributes.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>colgroup element</h1>
+      <p>
+        The <code>&lt;colgroup&gt;</code> element groups one or more
+        <code>&lt;col&gt;</code> elements. It is used to apply styles or
+        settings to a group of table columns.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;table border="1"&gt;
+  &lt;colgroup&gt;
+    &lt;col span="2" style="background-color: #f2f2f2;"&gt;
+    &lt;col style="background-color: #cccccc;"&gt;
+  &lt;/colgroup&gt;
+  &lt;tr&gt;
+    &lt;th&gt;Name&lt;/th&gt;
+    &lt;th&gt;Age&lt;/th&gt;
+    &lt;th&gt;City&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Alice&lt;/td&gt;
+    &lt;td&gt;25&lt;/td&gt;
+    &lt;td&gt;New York&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. Main attributes:</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>span</code></td>
+            <td>How many columns this group covers.</td>
+          </tr>
+          <tr>
+            <td><code>style</code></td>
+            <td>CSS styles to apply to the columns.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <h1>col element</h1>
+      <p>
+        The <code>&lt;col&gt;</code> element defines
+        <strong>individual columns</strong> inside a
+        <code>&lt;colgroup&gt;</code>. You can set styles or width for each
+        column.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;table border="1"&gt;
+  &lt;colgroup&gt;
+    &lt;col style="background-color: #f2f2f2;"&gt;
+    &lt;col style="background-color: #cccccc;"&gt;
+  &lt;/colgroup&gt;
+  &lt;tr&gt;
+    &lt;th&gt;Name&lt;/th&gt;
+    &lt;th&gt;Age&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Alice&lt;/td&gt;
+    &lt;td&gt;25&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. Key attributes:</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>span</code></td>
+            <td>Number of columns this tag applies to.</td>
+          </tr>
+          <tr>
+            <td><code>style</code></td>
+            <td>CSS styles for the column.</td>
+          </tr>
+          <tr>
+            <td><code>width</code></td>
+            <td>Width of the column.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>tbody element</h1>
+      <p>
+        The <code>&lt;tbody&gt;</code> element groups the
+        <strong>main body rows</strong> in a table. It helps organize the table
+        into sections.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;table border="1"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Name&lt;/th&gt;
+      &lt;th&gt;Age&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Alice&lt;/td&gt;
+      &lt;td&gt;25&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Bob&lt;/td&gt;
+      &lt;td&gt;30&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>No unique attributes. Supports global and ARIA attributes.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>thead element</h1>
+      <p>
+        The <code>&lt;thead&gt;</code> element groups the
+        <strong>header rows</strong> in a table. Usually contains
+        <code>&lt;th&gt;</code> cells.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;table border="1"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Name&lt;/th&gt;
+      &lt;th&gt;Age&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Alice&lt;/td&gt;
+      &lt;td&gt;25&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>No unique attributes. Supports global and ARIA attributes.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>tfoot element</h1>
+      <p>
+        The <code>&lt;tfoot&gt;</code> element groups the
+        <strong>footer rows</strong> in a table. Useful for summaries or totals.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;table border="1"&gt;
+  &lt;tfoot&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Total&lt;/td&gt;
+      &lt;td&gt;55&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tfoot&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Alice&lt;/td&gt;
+      &lt;td&gt;25&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Bob&lt;/td&gt;
+      &lt;td&gt;30&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>No unique attributes. Supports global and ARIA attributes.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div>
+      <h1>tr element</h1>
+      <p>
+        The <code>&lt;tr&gt;</code> element defines a <strong>row</strong> in a
+        table. Rows contain table header cells (<code>&lt;th&gt;</code>) or data
+        cells (<code>&lt;td&gt;</code>).
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;tr&gt;
+  &lt;th&gt;Name&lt;/th&gt;
+  &lt;th&gt;Age&lt;/th&gt;
+&lt;/tr&gt;
+
+&lt;tr&gt;
+  &lt;td&gt;Alice&lt;/td&gt;
+  &lt;td&gt;25&lt;/td&gt;
+&lt;/tr&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>No unique attributes. Supports global and ARIA attributes.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>td element</h1>
+      <p>
+        The <code>&lt;td&gt;</code> element defines a
+        <strong>data cell</strong> in a table row. It holds regular data.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;tr&gt;
+  &lt;td&gt;Alice&lt;/td&gt;
+  &lt;td&gt;25&lt;/td&gt;
+&lt;/tr&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. Common attributes:</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>colspan</code></td>
+            <td>How many columns this cell covers.</td>
+          </tr>
+          <tr>
+            <td><code>rowspan</code></td>
+            <td>How many rows this cell covers.</td>
+          </tr>
+          <tr>
+            <td><code>headers</code></td>
+            <td>IDs of header cells this data cell relates to.</td>
+          </tr>
+          <tr>
+            <td><code>scope</code></td>
+            <td>
+              Defines which cells this header or data cell relates to (usually
+              in <code>th</code>).
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>th element</h1>
+      <p>
+        The <code>&lt;th&gt;</code> element defines a
+        <strong>header cell</strong> in a table row. It usually holds titles or
+        labels.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;tr&gt;
+  &lt;th&gt;Name&lt;/th&gt;
+  &lt;th&gt;Age&lt;/th&gt;
+&lt;/tr&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. Common attributes:</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>colspan</code></td>
+            <td>How many columns this cell covers.</td>
+          </tr>
+          <tr>
+            <td><code>rowspan</code></td>
+            <td>How many rows this cell covers.</td>
+          </tr>
+          <tr>
+            <td><code>headers</code></td>
+            <td>IDs of header cells this cell relates to.</td>
+          </tr>
+          <tr>
+            <td><code>scope</code></td>
+            <td>Defines if this is header for a row, column, or group.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Example</h2>
+
+      <table border="1">
+        <!-- caption -->
+        <caption>
+          This is the &lt;caption&gt; element
+        </caption>
+
+        <!-- colgroup and col -->
+        <colgroup>
+          <col style="background-color: #fef6e4" />
+          <col style="background-color: #e0f7fa" />
+          <col style="background-color: #f0f0f0" />
+        </colgroup>
+
+        <!-- thead -->
+        <thead>
+          <tr>
+            <!-- tr -->
+            <th>&lt;th&gt;: Header 1</th>
+            <!-- th -->
+            <th>&lt;th&gt;: Header 2</th>
+            <th>&lt;th&gt;: Header 3</th>
+          </tr>
+        </thead>
+
+        <!-- tbody -->
+        <tbody>
+          <tr>
+            <td>&lt;td&gt;: Row 1, Cell 1</td>
+            <!-- td -->
+            <td>&lt;td&gt;: Row 1, Cell 2</td>
+            <td>&lt;td&gt;: Row 1, Cell 3</td>
+          </tr>
+          <tr>
+            <td>&lt;td&gt;: Row 2, Cell 1</td>
+            <td>&lt;td&gt;: Row 2, Cell 2</td>
+            <td>&lt;td&gt;: Row 2, Cell 3</td>
+          </tr>
+        </tbody>
+
+        <!-- tfoot -->
+        <tfoot>
+          <tr>
+            <td colspan="3">&lt;tfoot&gt;: This is the table footer</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+    <div>
+      <h1>form element</h1>
+      <p>
+        The <code>&lt;form&gt;</code> element is used to
+        <strong>collect user input</strong>. It can contain input fields,
+        checkboxes, radio buttons, buttons, etc.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;form action="/submit" method="post"&gt;
+  &lt;label for="name"&gt;Name:&lt;/label&gt;
+  &lt;input type="text" id="name" name="name"&gt;
+  &lt;button type="submit"&gt;Submit&lt;/button&gt;
+&lt;/form&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. Common attributes are:</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>action</code></td>
+            <td>Where to send form data (URL).</td>
+          </tr>
+          <tr>
+            <td><code>method</code></td>
+            <td>
+              How to send data: <code>get</code> (in URL) or
+              <code>post</code> (in body).
+            </td>
+          </tr>
+          <tr>
+            <td><code>target</code></td>
+            <td>Where to show the result (same tab, new tab, etc.).</td>
+          </tr>
+          <tr>
+            <td><code>autocomplete</code></td>
+            <td>
+              Let browser auto-fill inputs (<code>on</code>/<code>off</code>).
+            </td>
+          </tr>
+          <tr>
+            <td><code>novalidate</code></td>
+            <td>Skip HTML5 validation when submitting.</td>
+          </tr>
+          <tr>
+            <td><code>enctype</code></td>
+            <td>
+              Type of content to send (like <code>multipart/form-data</code> for
+              file upload).
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>label element</h1>
+      <p>
+        The <code>&lt;label&gt;</code> element
+        <strong>labels a form input</strong> so users know what the input is
+        for. It also helps screen readers and improves accessibility.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;label for="email"&gt;Email Address:&lt;/label&gt;
+&lt;input type="email" id="email" name="email"&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. Main attribute:</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>for</code></td>
+            <td>ID of the input this label is connected to.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>input element</h1>
+      <p>
+        The <code>&lt;input&gt;</code> element is used to get data from the
+        user. It can be many kinds (text, number, email, etc.) depending on its
+        <code>type</code>.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;input type="text" name="username" placeholder="Enter name"&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. Some important specific ones:</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>type</code></td>
+            <td>What kind of input it is (text, email, password, etc.).</td>
+          </tr>
+          <tr>
+            <td><code>name</code></td>
+            <td>Name of this input (used when sending form data).</td>
+          </tr>
+          <tr>
+            <td><code>value</code></td>
+            <td>Current value (what the user typed or default).</td>
+          </tr>
+          <tr>
+            <td><code>placeholder</code></td>
+            <td>Text shown when input is empty (a hint).</td>
+          </tr>
+          <tr>
+            <td><code>required</code></td>
+            <td>If present, user must fill this before submitting.</td>
+          </tr>
+          <tr>
+            <td><code>readonly</code></td>
+            <td>User can see but not change the value.</td>
+          </tr>
+          <tr>
+            <td><code>disabled</code></td>
+            <td>User cannot interact with this input.</td>
+          </tr>
+          <tr>
+            <td><code>min</code></td>
+            <td>Minimum allowed value (for numbers, dates, etc.).</td>
+          </tr>
+          <tr>
+            <td><code>max</code></td>
+            <td>Maximum allowed value.</td>
+          </tr>
+          <tr>
+            <td><code>step</code></td>
+            <td>Increment step (for number/date types).</td>
+          </tr>
+          <tr>
+            <td><code>pattern</code></td>
+            <td>Regex pattern that the input must match.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>input type="hidden"</h1>
+      <p>
+        This input is not shown to the user. It stores a value behind the
+        scenes.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;input type="hidden" name="userId" value="12345"&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        Supports global and input-specific attributes. But because it's hidden,
+        things like placeholder or readonly don’t show.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>name</code></td>
+            <td>Name to send with form data.</td>
+          </tr>
+          <tr>
+            <td><code>value</code></td>
+            <td>Stored value (not seen by user).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>input type="text" &amp; input type="search"</h1>
+      <p>
+        `type="text"` is the default; it lets user type any text.
+        `type="search"` is similar but specialized for search boxes (may show
+        “×” to clear etc.).
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;input type="text" name="fullName" placeholder="Your name"&gt;
+
+&lt;input type="search" name="q" placeholder="Search..."&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Many of same attributes apply: placeholder, maxlength, etc.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>maxlength</code></td>
+            <td>Maximum number of characters allowed.</td>
+          </tr>
+          <tr>
+            <td><code>minlength</code></td>
+            <td>Minimum characters required.</td>
+          </tr>
+          <tr>
+            <td><code>pattern</code></td>
+            <td>Regex pattern for which input must satisfy.</td>
+          </tr>
+          <tr>
+            <td><code>placeholder</code></td>
+            <td>Hint shown when input is empty.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>input type="tel"</h1>
+      <p>
+        `type="tel"` is for telephone numbers. It may bring up a phone keypad on
+        mobile devices.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;input type="tel" name="phone" placeholder="+91-123-4567890"&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports similar attributes like pattern for validation, etc.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>pattern</code></td>
+            <td>Pattern for valid phone number (e.g. `[0-9]{10}`).</td>
+          </tr>
+          <tr>
+            <td><code>placeholder</code></td>
+            <td>Example phone format shown.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>input type="url"</h1>
+      <p>
+        `type="url"` is for web addresses (URLs). Browser may check if it’s a
+        valid link.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;input type="url" name="website" placeholder="https://example.com"&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports attributes like pattern, required etc.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>pattern</code></td>
+            <td>Pattern to validate URL (if you want custom check).</td>
+          </tr>
+          <tr>
+            <td><code>placeholder</code></td>
+            <td>Example URL shown when empty.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>input type="email"</h1>
+      <p>
+        `type="email"` is for email addresses. Browser checks for “@” and domain
+        format.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;input type="email" name="userEmail" placeholder="user@example.com"&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>You can also allow multiple emails or patterns.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>multiple</code></td>
+            <td>Allow entering more than one email, separated by commas.</td>
+          </tr>
+          <tr>
+            <td><code>pattern</code></td>
+            <td>Custom pattern for email format.</td>
+          </tr>
+          <tr>
+            <td><code>placeholder</code></td>
+            <td>Example email shown when empty.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>input type="password"</h1>
+      <p>
+        `type="password"` hides what user types (shows dots or asterisks). Good
+        for secret input.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;input type="password" name="userPass" placeholder="Enter password"&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Similar attributes but value is hidden visually.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>maxlength</code></td>
+            <td>Max number of characters allowed.</td>
+          </tr>
+          <tr>
+            <td><code>pattern</code></td>
+            <td>Pattern password must match.</td>
+          </tr>
+          <tr>
+            <td><code>placeholder</code></td>
+            <td>Hint shown when empty.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>input type="date"</h1>
+      <p>
+        `type="date"` shows a date picker (calendar) so user can pick a date.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;input type="date" name="birthday"&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>You can restrict which dates are allowed.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>min</code></td>
+            <td>Earliest allowed date (YYYY-MM-DD).</td>
+          </tr>
+          <tr>
+            <td><code>max</code></td>
+            <td>Latest allowed date.</td>
+          </tr>
+          <tr>
+            <td><code>step</code></td>
+            <td>Steps between dates (in days).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>input type="month"</h1>
+      <p>`type="month"` lets user pick a month and year (no specific day).</p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;input type="month" name="anniversary"&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Attributes similar to date but for months.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>min</code></td>
+            <td>Earliest allowed month (YYYY-MM).</td>
+          </tr>
+          <tr>
+            <td><code>max</code></td>
+            <td>Latest allowed month.</td>
+          </tr>
+          <tr>
+            <td><code>step</code></td>
+            <td>Step in months.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <h1>input type="week"</h1>
+      <p>`type="week"` lets user pick a week (year + week number).</p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;input type="week" name="weekOfYear"&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Attributes to limit which weeks are allowed.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>min</code></td>
+            <td>Earliest allowed week (YYYY‑W##).</td>
+          </tr>
+          <tr>
+            <td><code>max</code></td>
+            <td>Latest allowed week.</td>
+          </tr>
+          <tr>
+            <td><code>step</code></td>
+            <td>Step in weeks.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>input type="time"</h1>
+      <p>
+        `type="time"` lets the user pick a time (hours and minutes). It usually
+        shows a time picker.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;input type="time" name="appointment"&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>You can limit allowed times.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>min</code></td>
+            <td>Earliest allowed time (e.g. "09:00").</td>
+          </tr>
+          <tr>
+            <td><code>max</code></td>
+            <td>Latest allowed time.</td>
+          </tr>
+          <tr>
+            <td><code>step</code></td>
+            <td>Interval in seconds (e.g. "60" = 1 min).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>input type="datetime-local"</h1>
+      <p>
+        `type="datetime-local"` lets the user choose both date and time, but
+        without a time zone.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;input type="datetime-local" name="meetingTime"&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>You can limit the range of date and time.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>min</code></td>
+            <td>Earliest date-time allowed (e.g. "2025-09-25T09:00").</td>
+          </tr>
+          <tr>
+            <td><code>max</code></td>
+            <td>Latest allowed date-time.</td>
+          </tr>
+          <tr>
+            <td><code>step</code></td>
+            <td>Steps in seconds.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>input type="number"</h1>
+      <p>
+        `type="number"` is used for numeric input. Users can enter a number or
+        use up/down arrows.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;input type="number" name="quantity" min="1" max="10"&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Good for restricting numeric input ranges.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>min</code></td>
+            <td>Smallest number allowed.</td>
+          </tr>
+          <tr>
+            <td><code>max</code></td>
+            <td>Biggest number allowed.</td>
+          </tr>
+          <tr>
+            <td><code>step</code></td>
+            <td>How much the number increases/decreases with arrows.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>input type="range"</h1>
+      <p>
+        `type="range"` shows a slider for selecting a value between two numbers.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;input type="range" name="volume" min="0" max="100" step="10"&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Helpful for interactive value selection.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>min</code></td>
+            <td>Lowest value allowed.</td>
+          </tr>
+          <tr>
+            <td><code>max</code></td>
+            <td>Highest value allowed.</td>
+          </tr>
+          <tr>
+            <td><code>step</code></td>
+            <td>How much the slider moves at a time.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>input type="color"</h1>
+      <p>`type="color"` opens a color picker so the user can choose a color.</p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;input type="color" name="favColor"&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Used for selecting color values (hex codes).</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>value</code></td>
+            <td>Default color (e.g. "#ff0000").</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>input type="checkbox"</h1>
+      <p>
+        `type="checkbox"` lets users select one or more options from a list.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;input type="checkbox" name="subscribe" value="yes"&gt; Subscribe
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Useful for multiple-choice inputs.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>checked</code></td>
+            <td>Start with the box checked.</td>
+          </tr>
+          <tr>
+            <td><code>value</code></td>
+            <td>The value sent when checked.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>input type="radio"</h1>
+      <p>
+        `type="radio"` lets users choose <strong>only one</strong> option from a
+        group.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;input type="radio" name="gender" value="male"&gt; Male
+&lt;input type="radio" name="gender" value="female"&gt; Female
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        All radio buttons in a group should have the same <code>name</code>.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>checked</code></td>
+            <td>Starts selected by default.</td>
+          </tr>
+          <tr>
+            <td><code>value</code></td>
+            <td>Sent when selected.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <h1>input type="file"</h1>
+      <p>
+        `type="file"` lets the user choose files to upload (e.g., images,
+        documents).
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;input type="file" name="resume"&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>You can allow single or multiple files, and limit types.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>multiple</code></td>
+            <td>Allows selecting more than one file.</td>
+          </tr>
+          <tr>
+            <td><code>accept</code></td>
+            <td>File types allowed (e.g., <code>.jpg,.pdf</code>).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <h1>input type="submit"</h1>
+      <p>
+        `type="submit"` creates a button that sends the form data to the server
+        when clicked.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;form action="/submit" method="post"&gt;
+  &lt;input type="text" name="name" placeholder="Your name"&gt;
+  &lt;input type="submit" value="Send"&gt;
+&lt;/form&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>This button submits the form it is in.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>value</code></td>
+            <td>Text shown on the button.</td>
+          </tr>
+          <tr>
+            <td><code>formaction</code></td>
+            <td>URL to send form data to (overrides form’s action).</td>
+          </tr>
+          <tr>
+            <td><code>formenctype</code></td>
+            <td>How to encode the form data (like for file uploads).</td>
+          </tr>
+          <tr>
+            <td><code>formmethod</code></td>
+            <td>HTTP method to use ("get" or "post").</td>
+          </tr>
+          <tr>
+            <td><code>formtarget</code></td>
+            <td>Where to open the response (e.g. <code>_blank</code>).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <h1>input type="image"</h1>
+      <p>
+        `type="image"` works like a submit button, but uses an image instead of
+        text.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;form action="/upload"&gt;
+  &lt;input type="image" src="submit.png" alt="Submit"&gt;
+&lt;/form&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        This button sends the form when clicked and records where it was
+        clicked.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>src</code></td>
+            <td>Image file path.</td>
+          </tr>
+          <tr>
+            <td><code>alt</code></td>
+            <td>
+              Text shown if image fails to load (important for accessibility).
+            </td>
+          </tr>
+          <tr>
+            <td><code>width</code></td>
+            <td>Image width.</td>
+          </tr>
+          <tr>
+            <td><code>height</code></td>
+            <td>Image height.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>input type="reset"</h1>
+      <p>
+        `type="reset"` creates a button that clears all the form fields back to
+        their default values.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;form&gt;
+  &lt;input type="text" name="firstName" value="John"&gt;
+  &lt;input type="reset" value="Clear Form"&gt;
+&lt;/form&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Useful when you want a button to undo changes made to a form.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>value</code></td>
+            <td>Text shown on the button.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <h1>input type="button"</h1>
+      <p>
+        `type="button"` makes a button that does nothing by default. It’s used
+        with JavaScript to do custom actions.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;input type="button" value="Click Me" onclick="alert('Hello!')"&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Must be used with JavaScript to do anything.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>value</code></td>
+            <td>Text shown on the button.</td>
+          </tr>
+          <tr>
+            <td><code>onclick</code></td>
+            <td>JavaScript to run when button is clicked.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>button element</h1>
+      <p>
+        The <code>&lt;button&gt;</code> element creates a clickable button. It
+        can be used to submit forms, reset forms, or trigger actions with
+        JavaScript.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;button type="submit"&gt;Submit&lt;/button&gt;
+&lt;button type="button" onclick="alert('Hi!')"&gt;Click Me&lt;/button&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. Key attributes:</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>type</code></td>
+            <td>
+              What the button does: <code>submit</code>, <code>reset</code>, or
+              <code>button</code>.
+            </td>
+          </tr>
+          <tr>
+            <td><code>disabled</code></td>
+            <td>Makes the button unclickable.</td>
+          </tr>
+          <tr>
+            <td><code>name</code></td>
+            <td>Name used when submitting form data.</td>
+          </tr>
+          <tr>
+            <td><code>value</code></td>
+            <td>Value sent when button is clicked (in forms).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>select element</h1>
+      <p>
+        The <code>&lt;select&gt;</code> element creates a drop-down list. Users
+        can pick one or more options.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;select name="fruit"&gt;
+  &lt;option value="apple"&gt;Apple&lt;/option&gt;
+  &lt;option value="banana"&gt;Banana&lt;/option&gt;
+&lt;/select&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. Common attributes:</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>name</code></td>
+            <td>Name used when submitting form data.</td>
+          </tr>
+          <tr>
+            <td><code>multiple</code></td>
+            <td>Allows multiple options to be selected.</td>
+          </tr>
+          <tr>
+            <td><code>disabled</code></td>
+            <td>Disables the dropdown.</td>
+          </tr>
+          <tr>
+            <td><code>size</code></td>
+            <td>Shows more options at once without dropdown.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <h1>datalist element</h1>
+      <p>
+        The <code>&lt;datalist&gt;</code> element provides a list of options for
+        an <code>&lt;input&gt;</code> field. It helps users pick from
+        suggestions.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;input list="browsers" name="browser"&gt;
+&lt;datalist id="browsers"&gt;
+  &lt;option value="Chrome"&gt;
+  &lt;option value="Firefox"&gt;
+  &lt;option value="Safari"&gt;
+&lt;/datalist&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>
+        No unique attributes. Connects to an <code>&lt;input&gt;</code> via the
+        <code>list</code> attribute.
+      </p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div>
+      <h1>optgroup element</h1>
+      <p>
+        The <code>&lt;optgroup&gt;</code> element groups related
+        <code>&lt;option&gt;</code> elements inside a
+        <code>&lt;select&gt;</code>. It adds a label above grouped options.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;select name="cars"&gt;
+  &lt;optgroup label="Electric"&gt;
+    &lt;option value="tesla"&gt;Tesla&lt;/option&gt;
+    &lt;option value="nissan"&gt;Nissan Leaf&lt;/option&gt;
+  &lt;/optgroup&gt;
+  &lt;optgroup label="Gasoline"&gt;
+    &lt;option value="toyota"&gt;Toyota&lt;/option&gt;
+    &lt;option value="ford"&gt;Ford&lt;/option&gt;
+  &lt;/optgroup&gt;
+&lt;/select&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. Important attributes:</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>label</code></td>
+            <td>Text shown as the group’s heading.</td>
+          </tr>
+          <tr>
+            <td><code>disabled</code></td>
+            <td>Makes all options inside unselectable.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <h1>option element</h1>
+      <p>
+        The <code>&lt;option&gt;</code> element defines a single choice inside a
+        <code>&lt;select&gt;</code> or <code>&lt;datalist&gt;</code>.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;select name="pet"&gt;
+  &lt;option value="dog"&gt;Dog&lt;/option&gt;
+  &lt;option value="cat" selected&gt;Cat&lt;/option&gt;
+  &lt;option value="bird"&gt;Bird&lt;/option&gt;
+&lt;/select&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. Common attributes:</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>value</code></td>
+            <td>The value sent when selected.</td>
+          </tr>
+          <tr>
+            <td><code>selected</code></td>
+            <td>Makes this option selected by default.</td>
+          </tr>
+          <tr>
+            <td><code>disabled</code></td>
+            <td>Prevents selection of this option.</td>
+          </tr>
+          <tr>
+            <td><code>label</code></td>
+            <td>Alternative label (rarely used).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>textarea element</h1>
+      <p>
+        The <code>&lt;textarea&gt;</code> element creates a multi-line text
+        input area for users to type longer text.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;textarea name="message" rows="4" cols="50"&gt;
+Type your message here...
+&lt;/textarea&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. Common ones:</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>name</code></td>
+            <td>Name of the textarea for form data.</td>
+          </tr>
+          <tr>
+            <td><code>rows</code></td>
+            <td>Number of visible text lines.</td>
+          </tr>
+          <tr>
+            <td><code>cols</code></td>
+            <td>Width of the textarea in characters.</td>
+          </tr>
+          <tr>
+            <td><code>placeholder</code></td>
+            <td>Light text shown when empty.</td>
+          </tr>
+          <tr>
+            <td><code>disabled</code></td>
+            <td>Disables typing inside.</td>
+          </tr>
+          <tr>
+            <td><code>readonly</code></td>
+            <td>Makes the text uneditable but selectable.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <h1>output element</h1>
+      <p>
+        The <code>&lt;output&gt;</code> element displays the result of a
+        calculation or user action on a form.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;form oninput="result.value=parseInt(a.value)+parseInt(b.value)"&gt;
+  &lt;input type="range" id="a" name="a" value="50"&gt;
+  &lt;input type="number" id="b" name="b" value="50"&gt;
+  &lt;output name="result" for="a b"&gt;100&lt;/output&gt;
+&lt;/form&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. Main attributes:</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>for</code></td>
+            <td>ID(s) of related input elements.</td>
+          </tr>
+          <tr>
+            <td><code>name</code></td>
+            <td>Name of the output element.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>progress element</h1>
+      <p>
+        The <code>&lt;progress&gt;</code> element shows how much of a task is
+        done, like a loading bar.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;progress value="70" max="100"&gt;70%&lt;/progress&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. Main attributes:</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>value</code></td>
+            <td>Current progress amount (number).</td>
+          </tr>
+          <tr>
+            <td><code>max</code></td>
+            <td>Maximum value for the progress (number).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>meter element</h1>
+      <p>
+        The <code>&lt;meter&gt;</code> element shows a measurement within a
+        known range, like disk space or temperature.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;meter value="0.6" min="0" max="1"&gt;60%&lt;/meter&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. Important attributes:</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>value</code></td>
+            <td>Current measurement value.</td>
+          </tr>
+          <tr>
+            <td><code>min</code></td>
+            <td>Minimum possible value (default 0).</td>
+          </tr>
+          <tr>
+            <td><code>max</code></td>
+            <td>Maximum possible value (default 1).</td>
+          </tr>
+          <tr>
+            <td><code>low</code></td>
+            <td>Low boundary for range (optional).</td>
+          </tr>
+          <tr>
+            <td><code>high</code></td>
+            <td>High boundary for range (optional).</td>
+          </tr>
+          <tr>
+            <td><code>optimum</code></td>
+            <td>Best or preferred value (optional).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>fieldset element</h1>
+      <p>
+        The <code>&lt;fieldset&gt;</code> element groups related fields inside a
+        form, creating a box around them.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;fieldset&gt;
+  &lt;legend&gt;Personal Information&lt;/legend&gt;
+  &lt;label&gt;Name: &lt;input type="text"&gt;&lt;/label&gt;
+  &lt;label&gt;Email: &lt;input type="email"&gt;&lt;/label&gt;
+&lt;/fieldset&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. No special attributes.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>legend element</h1>
+      <p>
+        The <code>&lt;legend&gt;</code> element defines a caption for the
+        <code>&lt;fieldset&gt;</code>, usually shown as the fieldset’s title.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;fieldset&gt;
+  &lt;legend&gt;Contact Details&lt;/legend&gt;
+  &lt;input type="text" name="phone"&gt;
+&lt;/fieldset&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. No special attributes.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>selectedcontent element</h1>
+      <p>
+        The <code>&lt;selectedcontent&gt;</code> element is used inside a
+        <code>&lt;select&gt;</code> to define the content shown when an option
+        is selected. (Note: This element is not widely supported.)
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;select&gt;
+  &lt;option&gt;Option 1&lt;/option&gt;
+  &lt;selectedcontent&gt;You selected Option 1&lt;/selectedcontent&gt;
+&lt;/select&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. No unique attributes.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div>
+      <h1>details element</h1>
+      <p>
+        The <code>&lt;details&gt;</code> element creates a section that the user
+        can open or close to show or hide more information.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;details&gt;
+  &lt;summary&gt;More info&lt;/summary&gt;
+  &lt;p&gt;Here is some extra information.&lt;/p&gt;
+&lt;/details&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. Key attribute:</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>open</code></td>
+            <td>Whether the details are shown (open) or hidden (closed).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>summary element</h1>
+      <p>
+        The <code>&lt;summary&gt;</code> element is used inside
+        <code>&lt;details&gt;</code> and acts like the title you click to open
+        or close the details.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;details&gt;
+  &lt;summary&gt;Click to expand&lt;/summary&gt;
+  &lt;p&gt;Hidden content shown here.&lt;/p&gt;
+&lt;/details&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. No special attributes.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>dialog element</h1>
+      <p>
+        The <code>&lt;dialog&gt;</code> element defines a popup or modal dialog
+        box that can be shown or hidden.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;dialog id="myDialog"&gt;
+  &lt;p&gt;This is a popup dialog.&lt;/p&gt;
+  &lt;button onclick="document.getElementById('myDialog').close()"&gt;Close&lt;/button&gt;
+&lt;/dialog&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. Important attributes:</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>open</code></td>
+            <td>Whether the dialog is visible.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>script element</h1>
+      <p>
+        The <code>&lt;script&gt;</code> element is used to add or run JavaScript
+        code on the webpage.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;script&gt;
+  alert('Hello world!');
+&lt;/script&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. Key attributes:</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>src</code></td>
+            <td>URL of an external JavaScript file.</td>
+          </tr>
+          <tr>
+            <td><code>async</code></td>
+            <td>Load script asynchronously.</td>
+          </tr>
+          <tr>
+            <td><code>defer</code></td>
+            <td>Delay execution until after the page is parsed.</td>
+          </tr>
+          <tr>
+            <td><code>type</code></td>
+            <td>Script language type (usually "text/javascript").</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>noscript element</h1>
+      <p>
+        The <code>&lt;noscript&gt;</code> element shows content if the browser
+        does not support or has disabled JavaScript.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;noscript&gt;
+  &lt;p&gt;Please enable JavaScript to see this page correctly.&lt;/p&gt;
+&lt;/noscript&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. No special attributes.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>template element</h1>
+      <p>
+        The <code>&lt;template&gt;</code> element holds HTML content that won’t
+        be shown when the page loads but can be used later with JavaScript.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;template id="myTemplate"&gt;
+  &lt;div&gt;This is a hidden template&lt;/div&gt;
+&lt;/template&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. No unique attributes.</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>slot element</h1>
+      <p>
+        The <code>&lt;slot&gt;</code> element is used in web components to mark
+        where content should be inserted.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;template id="myComponent"&gt;
+  &lt;div&gt;
+    &lt;slot name="title"&gt;Default Title&lt;/slot&gt;
+  &lt;/div&gt;
+&lt;/template&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. Main attribute:</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>name</code></td>
+            <td>Name of the slot to match content to insert.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h1>canvas element</h1>
+      <p>
+        The <code>&lt;canvas&gt;</code> element is a space on the page where you
+        can draw graphics with JavaScript.
+      </p>
+
+      <h2>Example</h2>
+      <pre>
+&lt;canvas id="myCanvas" width="200" height="100"&gt;&lt;/canvas&gt;
+
+&lt;script&gt;
+  var c = document.getElementById('myCanvas');
+  var ctx = c.getContext('2d');
+  ctx.fillStyle = 'red';
+  ctx.fillRect(20, 20, 150, 50);
+&lt;/script&gt;
+  </pre
+      >
+
+      <h2>Attributes</h2>
+      <p>Supports global and ARIA attributes. Important attributes:</p>
+
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Description (Simple Words)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>width</code></td>
+            <td>Width of the canvas in pixels (default 300).</td>
+          </tr>
+          <tr>
+            <td><code>height</code></td>
+            <td>Height of the canvas in pixels (default 150).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </body>
+</html>
